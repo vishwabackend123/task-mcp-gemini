@@ -29,7 +29,7 @@ An AI-powered Task Management System built with Node.js, TypeScript, and Google 
 task-mcp-gemini/
 │
 ├── src/
-│   ├── server.ts
+│   ├── mcp-server.ts
 │   └── ...
 │
 ├── .env
